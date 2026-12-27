@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Logo TK Santa Maria Tarutung">
+  <path d="M48 4 84 16v30c0 24-15 38-36 46C27 84 12 70 12 46V16Z" fill="#0F2C59"/>
+  <path d="M48 11 77 20.5V46c0 19.5-12 31-29 37.5C31 77 19 65.5 19 46V20.5Z" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M48 26l3.6 7.6 8.4 1.1-6.1 5.8 1.5 8.3L48 45l-7.4 3.8 1.5-8.3-6.1-5.8 8.4-1.1Z" fill="#F59E0B"/>
+  <path d="M28 62c6.5-3.4 13-3.4 20 .6 7-4 13.5-4 20-.6v11c-6.5-3.4-13-3.4-20 .6-7-4-13.5-4-20-.6Z" fill="#fff"/>
+  <path d="M48 62.6v11" stroke="#0F2C59" stroke-width="2.4"/>
+</svg>
